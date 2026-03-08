@@ -2,7 +2,6 @@ from logging.config import fileConfig
 from my_site.database.models import *
 from sqlalchemy import engine_from_config
 from sqlalchemy import pool
-from my_site.database.models import Base
 
 from alembic import context
 
